@@ -1,0 +1,2 @@
+printf("hi am ms")
+pritf("from kkp")
